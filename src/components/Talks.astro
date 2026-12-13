@@ -6,7 +6,31 @@ import TechTag from "@/components/TechTag.astro";
 <section id="talks" class="py-20 border-t border-white/5">
   <div class="mx-auto max-w-6xl px-6">
     <SectionHeading label="Talks & Open Source" heading="Community Contributions" />
-    <div class="mt-12 grid grid-cols-1 md:grid-cols-2 gap-6 items-start">
+    <div class="mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 items-start">
+
+      <!-- Interactive Tool -->
+      <div class="rounded-xl bg-surface-card border border-white/5 p-6">
+        <div class="flex items-center gap-2 mb-3">
+          <span class="text-accent">⚡</span>
+          <span class="text-xs font-semibold uppercase tracking-widest text-muted">Interactive Tool</span>
+        </div>
+        <h3 class="text-lg font-bold text-white">Spark Visualizer</h3>
+        <div class="mt-1 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm font-semibold">
+          <a href="https://spark-visualizer.vercel.app/" target="_blank" rel="noopener" class="text-accent hover:underline">spark-visualizer.vercel.app</a>
+          <span class="text-muted/50">·</span>
+          <a href="https://github.com/NuthanReddy/spark-visualizer-docs" target="_blank" rel="noopener" class="text-muted hover:text-accent hover:underline">Docs &amp; Fault Reference</a>
+        </div>
+        <p class="mt-3 text-sm text-muted leading-relaxed">
+          Interactive Apache Spark on YARN architecture canvas and 59-fault simulator tracing 100 components, Catalyst, WholeStageCodegen, Tungsten, shuffle, and all SIGKILL (exit 137) paths across PySpark, Scala, and Java.
+        </p>
+        <div class="mt-4 flex flex-wrap gap-2">
+          <TechTag name="Apache Spark" />
+          <TechTag name="PySpark" />
+          <TechTag name="Hadoop YARN" />
+          <TechTag name="Scala" />
+          <TechTag name="Java" />
+        </div>
+      </div>
 
       <!-- Talk -->
       <div class="rounded-xl bg-surface-card border border-white/5 p-6">

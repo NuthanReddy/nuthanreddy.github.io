@@ -48,13 +48,27 @@ const siteUrl = "https://nuthanreddy.dev";
 
     <script type="application/ld+json" set:html={JSON.stringify({
       "@context": "https://schema.org",
-      "@type": "Person",
-      "name": "Nuthan Reddy",
-      "jobTitle": "Lead Data & Software Engineer",
-      "url": "https://nuthanreddy.dev",
-      "sameAs": [
-        "https://linkedin.com/in/nuthanreddy/",
-        "https://github.com/NuthanReddy"
+      "@graph": [
+        {
+          "@type": "Person",
+          "@id": "https://nuthanreddy.dev/#person",
+          "name": "Nuthan Reddy",
+          "jobTitle": "Lead Data & Software Engineer",
+          "url": "https://nuthanreddy.dev",
+          "sameAs": [
+            "https://nuthanreddy.github.io/",
+            "https://linkedin.com/in/nuthanreddy/",
+            "https://github.com/NuthanReddy"
+          ]
+        },
+        {
+          "@type": "WebApplication",
+          "name": "Spark Visualizer",
+          "url": "https://spark-visualizer.vercel.app/",
+          "applicationCategory": "DeveloperApplication",
+          "description": "Interactive 100-component Apache Spark on YARN architecture visualizer and 59-fault simulator for PySpark, Scala, and Java.",
+          "author": { "@id": "https://nuthanreddy.dev/#person" }
+        }
       ]
     })} />
   </head>
